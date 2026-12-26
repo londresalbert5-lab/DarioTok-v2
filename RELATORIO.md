@@ -1,8 +1,8 @@
 # Relatório técnico - DarioTok (26/12/2026)
 
 ## Estado
-**Trabalho NÃO concluído segundo o seu critério: o APK ainda não foi compilado.**
-O ambiente usado não tem Android SDK nem acesso ao repositório Maven da Google.
+**APK compilado com sucesso no GitHub Actions** (execução 51944593636, 6 testes + `assembleDebug`).
+A primeira execução (51944378591) falhou pelo problema 14. A app ainda não foi testada num telemóvel.
 
 ## Problemas e correcções (encontrados por leitura do código)
 | # | Problema | Efeito | Correcção |
@@ -33,7 +33,9 @@ Verificação de sintaxe: sem erros (não verifica tipos nem bibliotecas Android
 
 Cobrem: limite de 10 minutos, alternar favorito, nome de pasta, formato de duração.
 
-**Não testado:** compilação Android, interface, permissões, MediaStore, player, apagar, partilha, playlists, anotações, pastas ocultas, tema.
+No GitHub Actions, o passo de testes unitários e a compilação do APK terminaram com sucesso.
+
+**Não testado:** interface, permissões, MediaStore, player, apagar, partilha, playlists, anotações, pastas ocultas, tema.
 
 ## Lista para testar no telemóvel
 - [ ] A app abre e pede acesso aos vídeos
