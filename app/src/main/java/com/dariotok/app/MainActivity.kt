@@ -421,7 +421,7 @@ private fun BottomBar(page: Page, fg: Color, bg: Color, onPage: (Page) -> Unit) 
     NavigationBar(containerColor = bg, contentColor = fg) {
         val items = listOf(Page.FEED to Icons.Default.Home, Page.FAVORITES to Icons.Default.Favorite, Page.CAMERA to Icons.Default.CameraAlt, Page.EDITOR to Icons.Default.Edit, Page.SETTINGS to Icons.Default.Settings)
         items.forEach { (target, icon) ->
-            NavigationBarItem(selected = page == target, onClick = { onPage(target) }, icon = { Icon(icon, null) }, label = { Text(when (target) { Page.FEED -> "Vídeos"; Page.FAVORITES -> "Favoritos"; Page.CAMERA -> "Câmara"; Page.EDITOR -> "Editor"; Page.SETTINGS -> "Definições" }, fontSize = 9.sp) }, colors = NavigationBarItemDefaults.colors(selectedIconColor = fg, unselectedIconColor = fg.copy(alpha = .55f), selectedTextColor = fg, unselectedTextColor = fg.copy(alpha = .55f), indicatorColor = bg))
+            NavigationBarItem(selected = page == target, onClick = { onPage(target) }, icon = { Icon(icon, null) }, label = { Text(when (target) { Page.FEED -> "Vídeos"; Page.FAVORITES -> "Favoritos"; Page.CAMERA -> "Câmara"; Page.EDITOR -> "Editor"; Page.SETTINGS -> "Definições"; Page.PLAYLIST -> "Playlist" }, fontSize = 9.sp) }, colors = NavigationBarItemDefaults.colors(selectedIconColor = fg, unselectedIconColor = fg.copy(alpha = .55f), selectedTextColor = fg, unselectedTextColor = fg.copy(alpha = .55f), indicatorColor = bg))
         }
     }
 }

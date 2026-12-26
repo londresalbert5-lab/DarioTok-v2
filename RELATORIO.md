@@ -20,6 +20,7 @@ O ambiente usado não tem Android SDK nem acesso ao repositório Maven da Google
 |11|Coração só adicionava|Não se podia desmarcar|Alterna (confirme se é o que quer)|
 |12|Favoritos vazios em reprodução|Sem botão para voltar|Volta à lista|
 |13|Mudar favoritos saltava para o vídeo inicial|Posição perdida|Só posiciona ao abrir|
+|14|`when` da barra inferior sem o caso `PLAYLIST` (só apareceu na compilação real)|Não compilava|Caso acrescentado; não altera o que se vê|
 
 ## Prevenção
 - Java e Kotlin fixados em 17 (evita conflito de versões JVM).
